@@ -101,13 +101,29 @@ nav {
     margin: 0 24px;
 }
 
+.nav__link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    height: 2px;
+    width: 100%;
+    background: #6415ff;
+    transition: all 300ms ease;
+    opacity: 0;
+}
+
+.nav__link:hover::after {
+    opacity: 1;
+}
+
 .login {
     margin-left: 48px;
 }
 
 .nav__link--primary {
-    color: rgb(255, 255, 255);
-    background-color: rgb(100, 21, 255);
+    color: #fff;
+    background-color: #6415ff;
     line-height: 1.5;
     width: auto;
     margin: 2px 0px 0px;
@@ -118,6 +134,17 @@ nav {
     border-color: currentcolor;
     border-image: none;
     transition: all 300ms ease;
+}
+
+.nav__link--primary::after {
+    content: "";
+    width: 0;
+    height: 0;
+}
+
+.nav__link--primary:hover {
+    background-color: #5011cc;
+    color: #fff;
 }
 
 .btn__menu {
